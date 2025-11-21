@@ -1,0 +1,71 @@
+📘 README – Cómo correr el proyecto UniBot
+1️⃣ Requisitos
+
+Instalar en el PC:
+
+Python 3.10 o superior
+
+Navegador web
+
+Una API Key de OpenAI
+
+2️⃣ Preparar el backend (FastAPI)
+1. Abrir consola en la carpeta del backend
+cd ruta/del/proyecto/unibot_project/backend
+
+2. (Opcional) Crear y activar entorno virtual
+python -m venv venv
+venv\Scripts\activate
+
+3. Instalar dependencias
+pip install fastapi "uvicorn[standard]" python-dotenv openai
+
+4. Crear archivo .env
+
+Dentro de la carpeta backend, crear:
+
+.env
+
+
+Y agregar:
+
+OPENAI_API_KEY=TU_API_KEY_AQUI
+
+5. Ejecutar el servidor
+python -m uvicorn main:app --reload
+
+
+El backend queda disponible en:
+
+http://127.0.0.1:8000
+
+3️⃣ Ejecutar el frontend
+Opción A — Más fácil
+
+Ir a la carpeta frontend
+
+Abrir index.html con doble clic
+
+El chat debe aparecer en la parte inferior derecha
+
+Opción B — Servidor estático (opcional)
+
+Si tienes Node.js:
+
+cd frontend
+npx serve
+
+
+Se abrirá en una URL como:
+
+http://localhost:3000
+
+4️⃣ Probar el chatbot
+
+Asegurarse de que el backend esté corriendo
+
+Abrir el index.html
+
+Enviar mensajes en el chat
+
+Ver respuestas usando IA

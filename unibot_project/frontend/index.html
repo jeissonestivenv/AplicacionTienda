@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encabezado con Filtros</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <div class="header-container">
+    <div class="main-menu">
+      <nav>
+        <ul>
+          <li><img src="main-logo.png" alt="Logo" /></li>
+          <li class="espacio">Elemento 1</li>
+
+          <li><a href="#">Graduados</a></li>
+          <li><a href="#">Estudiantes</a></li>
+          <li><a href="#">Estado de Admisión</a></li>
+          <li><a href="#">Reingresos</a></li>
+          <li><a href="#">Pago en Línea</a></li>
+          <li><a href="#">Aplicativos</a></li>
+          <li><a href="#">Emisora</a></li>
+          <li><a href="#">Blog</a></li>
+
+          <!-- BOTÓN ARREGLADO -->
+          <li><button class="menu-btn">Trabajo Con Nosotros</button></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Filtros adicionales -->
+  <div class="filters-container">
+    <div class="additional-menu">
+      <nav>
+        <ul>
+          <li><a href="#">La Institución</a></li>
+          <li><a href="#">Estudia con Nosotros</a></li>
+          <li><a href="#">Facultades</a></li>
+          <li><a href="#">Programas</a></li>
+          <li><a href="#">Nuevo Campus</a></li>
+          <li><a href="#">SENA</a></li>
+          <li><a href="#">Zona Financiera</a></li>
+          <li><a href="#">EdTech</a></li>
+
+          <!-- BOTÓN ARREGLADO -->
+          <li><button class="search-btn"><img src="descargar.jpeg" alt="Logo" /></button></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+<div class="url">
+  <a href="https://ucompensar.edu.co/">INICIO </a>
+  <a href="https://ucompensar.edu.co/programas/">/PROGRAMAS /</a>
+  <p> INGENERIA DE SOFTWARE - BOGOTA</p>
+</div>
+
+<div class="Info">
+  <hr>
+  <button disabled>Presencial</button>
+</div>
+
+<div class="Info2">
+  <h1>Ingeniería de <br>Software – Bogotá</h1>
+  <img src="ing-software.png">
+  <p>Desarrolla soluciones de software y conviértete en un líder <br> 
+  digital de uno de los sectores con mayor crecimiento del mercado. <br> 
+  Obtén tres titulaciones a lo largo de tu formación</p>
+
+  <div class="Button1"><button>Inscribete aqui</button></div>
+  <div class="Button2"><button>Ver tarifas de credito aqui</button></div>
+
+  <div class="cuadro">
+    <button>
+      <p>SNIES: 109130</p>
+      <p>Resolución: 9058 del 28 de agosto de 2019</p>
+      <p>Duración del programa: 10 semestres</p>
+      <p>Facultad de: Ingeniería</p>
+      <p>Años de vigencia: 7 años</p>
+      <p>Jornada diurna: 7:00 a.m. a 1:00 p.m.</p>
+      <p>Jornada nocturna: 6:00 p.m. a 10:00 p.m.</p>
+    </button>
+  </div>
+</div>
+
+<div class="Form">
+  <hr>
+  <h2>Déjanos tus datos</h2>
+
+  <div class="Primera">
+    <input type="text" placeholder="Nombre">
+    <input type="text" placeholder="Apellido">
+  </div>
+
+  <div class="Segunda">
+    <input type="text" placeholder="Documento de identidad">
+    <input type="email" placeholder="Correo">
+    <input type="tel" placeholder="Celular">
+  </div>
+
+  <div class="General">
+    <div class="Estudios">
+      <label for="inicio-estudios">¿Cuándo planeas iniciar tus estudios?</label><br>
+      <select id="inicio-estudios" name="inicio-estudios">
+        <option value="inmediatamente">Inmediatamente</option>
+        <option value="proximos-3-meses">Próximos 3 meses</option>
+        <option value="proximos-6-meses">Próximos 6 meses</option>
+        <option value="dentro-de-un-ano">Dentro de un año</option>
+        <option value="aun-no-estoy-seguro">Aún no estoy seguro</option>
+      </select>
+    </div>
+
+    <div class="Escolaridad">
+      <label for="nivel-escolaridad">¿Cuál es tu nivel de escolaridad?</label><br>
+      <select id="nivel-escolaridad" name="nivel-escolaridad">
+        <option>9°</option>
+        <option>10°</option>
+        <option>11°</option>
+        <option>Bachiller</option>
+        <option>Técnico</option>
+        <option>Tecnólogo</option>
+        <option>Profesional</option>
+        <option>Especialista</option>
+      </select>
+    </div>
+
+    <div class="Canal">
+      <label for="canal-preferido">Canal preferido de contacto</label><br>
+      <select id="canal-preferido" name="canal-preferido">
+        <option value="todos">Todos</option>
+        <option value="correo">Correo</option>
+        <option value="telefono">Teléfono</option>
+        <option value="whatsapp">WhatsApp</option>
+        <option value="sms">SMS</option>
+      </select>
+    </div>
+
+    <div class="Financiacion">
+      <label for="financiacion">¿Necesitas financiación?</label><br>
+      <select id="financiacion" name="financiacion">
+        <option value="si">Sí</option>
+        <option value="no">No</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="terminos">
+    <label for="terminos">
+      <input type="checkbox" id="terminos" name="terminos" required>
+      Acepto los <a href="#">Política de Protección de Datos Personales.</a>
+    </label>
+    <button>Enviar</button>
+  </div>
+
+  <hr>
+</div>
+
+<div class="ultimo">
+  <img src="Logo-Fundacion-Universitaria-compensar.svg">
+</div>
+
+<!-- CHATBOT FLOTANTE -->
+<div id="chatbot-container">
+  <div id="chatbot-header" onclick="toggleChatbot()">
+    <span>UniBot</span>
+  </div>
+
+  <div id="chatbot-body">
+    <div id="chatbot-messages"></div>
+
+    <div id="chatbot-input-container">
+      <input type="text" id="chatbot-input" placeholder="Escribe tu pregunta..."
+             onkeydown="if(event.key==='Enter'){sendMessage();}">
+      <button id="chatbot-send-btn" onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+</div>
+
+<script src="chatbot.js"></script>
+
+</body>
+</html>
